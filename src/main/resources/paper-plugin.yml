@@ -1,0 +1,4 @@
+name: Communimod
+version: '1.0.0-SNAPSHOT'
+main: dev.infen.communimod
+api-version: '1.21'
